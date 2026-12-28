@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+<defs>
+<pattern id="mesh" width="48" height="26" patternUnits="userSpaceOnUse"><path d="M0 13 24 0 48 13 24 26Z" stroke="#ded4ff" opacity=".17"/></pattern>
+<linearGradient id="a" x2="1" y2=".9"><stop stop-color="#ded4ff"/><stop offset="1" stop-color="#8a79f1"/></linearGradient>
+<linearGradient id="b"><stop stop-color="#382a83"/><stop offset=".4" stop-color="#8a79f1"/><stop offset="1" stop-color="#382a83"/></linearGradient>
+</defs>
+<rect width="320" height="340" fill="url(#mesh)"/>
+<g stroke="#ded4ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+<path opacity=".6" d="M0 76l67 37v50l50 29M322 65l-60 33v59l-41 23M0 285l66-36v-29l47-25m209 82-46-25v-28l-38-20"/>
+<g fill="#ded4ff"><circle cx="67" cy="113" r="4"/><circle cx="262" cy="98" r="4"/><circle cx="66" cy="249" r="4"/><circle cx="276" cy="252" r="4"/></g>
+<path d="M70 180V78m182 103V78" stroke-width="8"/><path d="M52 58q18-17 36 0M37 44q33-32 66 0m131 14q18-17 36 0m-51-14q33-32 66 0" stroke-width="5"/><g transform="translate(0 33)"><path fill="url(#b)" d="M51 160v38l109 58 109-58v-38"/><path fill="url(#a)" d="M51 160l109-58 109 58-109 58Z"/><path fill="#382a83" d="M160 218v38l109-58v-38Z"/><path d="M69 187l30 16m12 6 9 5m9 5 9 5m42 3 54-29" stroke-width="7"/></g><g transform="translate(0 -16)"><path fill="url(#b)" d="M51 160v38l109 58 109-58v-38"/><path fill="url(#a)" d="M51 160l109-58 109 58-109 58Z"/><path fill="#382a83" d="M160 218v38l109-58v-38Z"/><path d="M69 187l30 16m12 6 9 5m9 5 9 5m42 3 54-29" stroke-width="7"/></g><path d="m123 143 73 0m-16-13 16 13-16 13m-42 0-15-13 15-13" stroke="#382a83" stroke-width="7"/></g></svg>

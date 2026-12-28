@@ -1,0 +1,42 @@
+name: Daily Intelligence
+on:
+  schedule:
+    - cron: '0,25 7 * * *'
+      timezone: America/Toronto
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-intelligence
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect and validate before replacing the edition
+        env:
+          TZ: America/Toronto
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            if node -e 'const t=new Date(require("./news/news.json").generatedAt);process.exit(t.toDateString()===new Date().toDateString() && t.getHours()>=7?0:1)'; then
+              if curl -fsSL "https://tklsecurity.com/news/news.json?verify=$GITHUB_RUN_ID" | cmp -s - news/news.json; then exit 0; fi
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+              exit 0
+            fi
+          fi
+          node .github/brief/publish.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news/news.json
+          git commit -m "Refresh Daily Intelligence edition"
+          git push origin HEAD:main
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

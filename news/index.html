@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily Intelligence | Thiago Luna</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap row"><a class="logo" href="../"><b>TL</b> Thiago Luna</a><nav><a href="../">Profile</a><a href="../#architecture">Architecture</a><a href="./" aria-current="page">Daily Intelligence</a></nav><button id="saved" aria-pressed="false">Saved</button></div></header>
+<main class="wrap">
+<div class="row mast"><div><small>TKL Security &nbsp; / &nbsp; Executive briefing</small><h1>Daily <span>Intelligence</span></h1></div><div class="edition"><strong>Daily briefing</strong><div id="stamp"></div></div></div>
+<section class="grid" aria-label="Featured stories"></section>
+<section class="overview"><h2>Briefing at a glance</h2><p>All stories in this edition. Select a chart entry to filter the feed.</p><div id="charts"></div></section>
+<section class="feed" id="feed"><div class="row"><h2>Intelligence feed</h2><input type="search" placeholder="Search stories or CVEs" aria-label="Search stories or CVEs"><select id="risk" aria-label="Severity"><option value="">All severities</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option></select><select id="order" aria-label="Sort"><option>Newest first</option><option>Highest priority</option></select></div>
+<div id="topics"></div><div class="row"><strong id="publisher"></strong><div aria-live="polite" id="count"></div><button id="reset">Clear filters</button></div>
+<div id="stories"></div><button id="more">Show more stories ↓</button></section>
+<footer>Automated ranking and severity estimates from RSS feeds. Verify details with the original publisher. <a href="../#contact">Contact Thiago ↗</a></footer>
+</main>
+<dialog><form method="dialog"><button aria-label="Close">✕</button></form><div id="reader"></div><button id="save"></button></dialog>
+<script type="module" src="app.js"></script></html>
