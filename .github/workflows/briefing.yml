@@ -1,7 +1,9 @@
 name: Daily Intelligence
 on:
   schedule:
-    - cron: '0,25 7 * * *'
+    - cron: '0,13,25,43 7 * * *'
+      timezone: America/Toronto
+    - cron: '17 8 * * *'
       timezone: America/Toronto
   workflow_dispatch:
 permissions:

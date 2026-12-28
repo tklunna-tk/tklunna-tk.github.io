@@ -96,3 +96,5 @@ dialog form{position:relative}
  article p{max-width:none}
 }
 @media(max-width:510px){article>div{width:100%}article h2{margin-top:42px}}
+
+#stamp.stale{background:#fff1cd;color:#773c00;padding:4px 8px;border-radius:4px;font-weight:600}

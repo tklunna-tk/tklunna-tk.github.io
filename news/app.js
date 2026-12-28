@@ -3,7 +3,29 @@ const data=await fetch('./news.json',{cache:'no-store'}).then(r=>r.json())
 const ranked=data.items.slice().sort((a,b)=>b.priorityScore-a.priorityScore)
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const date=(value,full=false)=>new Date(value).toLocaleString('en-CA',{timeZone:'America/Toronto',month:'short',day:'numeric',...(full?{year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}:{})})
-$('#stamp').textContent=(Date.now()-Date.parse(data.generatedAt)>26*3600000?'Last available edition · ':'Updated · ')+date(data.generatedAt,true)
+const toronto=new Intl.DateTimeFormat('en-CA',{
+  timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'
+})
+function localTime(ms){
+  const {year,month,day,hour}=Object.fromEntries(toronto.formatToParts(ms).map(p=>[p.type,p.value]))
+  return {day:year+month+day,hour:Number(hour)}
+}
+function staleEdition(generatedAt,now){
+  const ms=Date.parse(generatedAt)
+  if(!Number.isFinite(ms)||ms>now) return true
+  const edition=localTime(ms),today=localTime(now)
+  // Before the 08:00 deadline, yesterday's edition is still valid.
+  const due=today.hour<8?localTime(now-12*3600000).day:today.day
+  return edition.day<due || (edition.day===due && edition.hour<7)
+}
+function updateStamp(){
+  const stamp=$('#stamp')
+  const stale=staleEdition(data.generatedAt,Date.now())
+  stamp.classList.toggle('stale',stale)
+  stamp.textContent=(stale?'Older edition · Reload to check for updates · ':'Updated · ')+date(data.generatedAt,true)
+}
+updateStamp()
+setInterval(updateStamp,60000)
 const topics=['All','Cybersecurity','AI','Cloud','Vulnerabilities','Threat intel','Privacy','Regulation','IT']
 const category=x=>topics[1+['Cybersecurity','Artificial Intelligence','Cloud Security','Vulnerabilities and Exploits','Threat Intelligence','Data Privacy','Regulatory and Compliance Updates','Information Technology'].indexOf(x.category)]
 const badge=x=>`<em class="${esc(x.severity)}">${esc(x.severity)}</em>`
