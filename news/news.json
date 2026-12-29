@@ -1,6 +1,558 @@
 {
-  "generatedAt": "2026-12-28T19:51:47.124Z",
+  "generatedAt": "2026-12-29T19:32:09.504Z",
   "items": [
+    {
+      "id": "news-17e7d2y",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T19:17:32.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "priorityScore": 90
+    },
+    {
+      "id": "news-yu5mwd",
+      "topic": "Security News",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T16:32:43.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-14448yp",
+      "topic": "Technology News",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-xdk9pr",
+      "topic": "Vulnerability Management",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:11:48.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-18vijdg",
+      "topic": "AI Security & Governance",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:11:45.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-1lugfu3",
+      "topic": "Threat Research",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:07:53.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-s6ars",
+      "topic": "Technology News",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T16:04:50.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1h0q6rb",
+      "topic": "Threat Intelligence",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T15:00:16.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-8sacv3",
+      "topic": "AI Security & Governance",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T14:43:10.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-tei6dl",
+      "topic": "Security Analysis",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-29T14:30:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-dfab5w",
+      "topic": "Security Analysis",
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-11gpe7q",
+      "topic": "Technology News",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1mogxow",
+      "topic": "Technology News",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-w983r9",
+      "topic": "Data Breach & Privacy",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "category": "Data Privacy",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 41
+    },
+    {
+      "id": "news-1w8gk9p",
+      "topic": "Technology News",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1v1p3vs",
+      "topic": "Compliance & Regulation",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "category": "Regulatory and Compliance Updates",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 41
+    },
+    {
+      "id": "news-1c98rxl",
+      "topic": "Vulnerability Management",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:46:39.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "priorityScore": 70
+    },
+    {
+      "id": "news-11l3qaa",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:31:15.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [],
+      "priorityScore": 84
+    },
+    {
+      "id": "news-q446d7",
+      "topic": "Security News",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T12:28:42.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-uu4r3k",
+      "topic": "Compliance & Regulation",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:15:11.000Z",
+      "category": "Regulatory and Compliance Updates",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1qjp7en",
+      "topic": "Known Exploited Vulnerabilities",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:03:05.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [],
+      "priorityScore": 84
+    },
+    {
+      "id": "news-t5f5s",
+      "topic": "Technology News",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-tcizrk",
+      "topic": "AI Security & Governance",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 41
+    },
+    {
+      "id": "news-1txaafw",
+      "topic": "AI News",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "source": "WIRED AI",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 26
+    },
+    {
+      "id": "news-1bvzpqj",
+      "topic": "Security News",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T10:56:50.000Z",
+      "category": "Information Technology",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-gkr5ro",
+      "topic": "AI Security & Governance",
+      "title": "The Worst Hacks of 2026",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "source": "WIRED AI",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 42
+    },
+    {
+      "id": "news-t7jkhv",
+      "topic": "Security News",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T09:16:32.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [],
+      "priorityScore": 84
+    },
+    {
+      "id": "news-nwpsfp",
+      "topic": "Cloud & Identity Security",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T08:14:58.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1u3iyy9",
+      "topic": "Vulnerability Management",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T07:50:25.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "priorityScore": 90
+    },
+    {
+      "id": "news-1sf8te0",
+      "topic": "Vulnerability Management",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T04:18:04.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [],
+      "priorityScore": 94
+    },
+    {
+      "id": "news-bx6kzt",
+      "topic": "Threat Research",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T04:07:44.000Z",
+      "category": "Information Technology",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-doylie",
+      "topic": "Cloud & Identity Security",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:48:40.000Z",
+      "category": "Data Privacy",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-t1r001",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:36:54.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-i4yhsk",
+      "topic": "Threat Intelligence",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:18:00.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-qohe9d",
+      "topic": "Threat Research",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:17:05.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [],
+      "priorityScore": 64
+    },
+    {
+      "id": "news-12ab2u0",
+      "topic": "Threat Research",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:01:25.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1tsw4wz",
+      "topic": "Security News",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T22:51:08.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-w1p16a",
+      "topic": "Security News",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T21:37:41.000Z",
+      "category": "Information Technology",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-qb9yo6",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T19:59:35.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [],
+      "priorityScore": 94
+    },
     {
       "id": "news-d5mrp7",
       "topic": "Technology News",
@@ -13,35 +565,35 @@
       "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-1v6960l",
       "topic": "Zero-Day & Critical Flaws",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in…",
       "source": "The Hacker News",
       "publishedAt": "2026-12-28T17:00:39.000Z",
       "category": "Vulnerabilities and Exploits",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
-      "severity": "low",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
       "cves": [],
-      "priorityScore": 38
+      "priorityScore": 91
     },
     {
       "id": "news-lcsnmd",
-      "topic": "Threat Intelligence",
+      "topic": "Threat Research",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.…",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two…",
       "source": "The Hacker News",
       "publishedAt": "2026-12-28T16:27:40.000Z",
-      "category": "Threat Intelligence",
+      "category": "Artificial Intelligence",
       "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1n8k65w",
@@ -55,7 +607,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-16w88gm",
@@ -69,7 +621,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-5qnt0k",
@@ -83,21 +635,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
-    },
-    {
-      "id": "news-boxdp0",
-      "topic": "Technology News",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T15:46:39.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
+      "priorityScore": 41
     },
     {
       "id": "news-w3y935",
@@ -111,7 +649,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-atj591",
@@ -125,21 +663,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
-    },
-    {
-      "id": "news-1miprmg",
-      "topic": "Technology News",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "category": "Regulatory and Compliance Updates",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
+      "priorityScore": 41
     },
     {
       "id": "news-1y7mx0l",
@@ -153,7 +677,21 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
+    },
+    {
+      "id": "news-69ly6h",
+      "topic": "Security Analysis",
+      "title": "A Tour of Hacktivism in the United States",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-28T14:30:00.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
     },
     {
       "id": "news-1hpak3d",
@@ -165,20 +703,6 @@
       "category": "Cybersecurity",
       "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 28
-    },
-    {
-      "id": "news-1ofdo4e",
-      "topic": "Technology News",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
       "priorityScore": 25
@@ -195,76 +719,6 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
-    },
-    {
-      "id": "news-1ha2np5",
-      "topic": "Technology News",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-nbwgq1",
-      "topic": "Technology News",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-19iuaas",
-      "topic": "Security News",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T12:23:41.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 28
-    },
-    {
-      "id": "news-1eyqqlz",
-      "topic": "Technology News",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-1vwb9dw",
-      "topic": "Technology News",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "category": "Regulatory and Compliance Updates",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
-      "severity": "low",
-      "cves": [],
       "priorityScore": 25
     },
     {
@@ -279,7 +733,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 26
+      "priorityScore": 23
     },
     {
       "id": "news-zo0d7e",
@@ -293,7 +747,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 26
+      "priorityScore": 23
     },
     {
       "id": "news-89hq6k",
@@ -307,7 +761,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 84
+      "priorityScore": 81
     },
     {
       "id": "news-1awqvuv",
@@ -321,7 +775,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1of8o9i",
@@ -335,7 +789,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 84
+      "priorityScore": 81
     },
     {
       "id": "news-19twaje",
@@ -349,7 +803,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-wu2uia",
@@ -365,63 +819,7 @@
       "cves": [
         "CVE-2026-160591"
       ],
-      "priorityScore": 70
-    },
-    {
-      "id": "news-y454fp",
-      "topic": "Data Breach & Privacy",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-27T16:40:59.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 61
-    },
-    {
-      "id": "news-e7ofqb",
-      "topic": "Data Breach & Privacy",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-27T15:37:46.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 61
-    },
-    {
-      "id": "news-k61nv4",
-      "topic": "Technology News",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-10pzwpy",
-      "topic": "Technology News",
-      "title": "How China’s EVs became an existential threat to the US",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
+      "priorityScore": 67
     },
     {
       "id": "news-a5d8f",
@@ -452,48 +850,6 @@
       "priorityScore": 39
     },
     {
-      "id": "news-129l4t1",
-      "topic": "Security News",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-26T16:49:38.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-zcbx8o",
-      "topic": "Vulnerability Management",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-26T15:32:34.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-alh35d",
-      "topic": "Security News",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-26T14:31:40.000Z",
-      "category": "Information Technology",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
       "id": "news-c07f2g",
       "topic": "AI News",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -505,7 +861,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 23
+      "priorityScore": 20
     },
     {
       "id": "news-1fntflq",
@@ -519,205 +875,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 23
-    },
-    {
-      "id": "news-113cnuy",
-      "topic": "Threat Research",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-26T08:47:44.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-1n5ds90",
-      "topic": "Threat Research",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-26T06:46:11.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-urpdbt",
-      "topic": "Threat Intelligence",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T22:10:54.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-1nh6zx7",
-      "topic": "Threat Intelligence",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T18:28:52.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-82j10u",
-      "topic": "Threat Research",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T17:19:21.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-1viuoh9",
-      "topic": "Zero-Day & Critical Flaws",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T15:53:47.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
-      "severity": "critical",
-      "cves": [],
-      "priorityScore": 78
-    },
-    {
-      "id": "news-1h10d40",
-      "topic": "Supply Chain & Malware",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-25T15:21:32.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-a1no7v",
-      "topic": "Supply Chain & Malware",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T10:01:01.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-1lkxg1n",
-      "topic": "Threat Research",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T09:15:38.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-gtt67q",
-      "topic": "Vulnerability Management",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T06:53:34.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-114015"
-      ],
-      "priorityScore": 64
-    },
-    {
-      "id": "news-xhu44d",
-      "topic": "Threat Research",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T06:09:38.000Z",
-      "category": "Information Technology",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-1u732dw",
-      "topic": "Supply Chain & Malware",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-25T05:46:28.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-pj7san",
-      "topic": "Data Breach & Privacy",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T20:35:45.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-pd7qtc",
-      "topic": "Vulnerability Management",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T16:02:30.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 68
+      "priorityScore": 20
     },
     {
       "id": "news-q5vwy1",
@@ -734,48 +892,6 @@
       "priorityScore": 22
     },
     {
-      "id": "news-ic6dz6",
-      "topic": "Threat Research",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T14:09:37.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
-      "id": "news-u3ffhn",
-      "topic": "Supply Chain & Malware",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T14:06:20.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-17ljhzt",
-      "topic": "Data Breach & Privacy",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T14:00:43.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
       "id": "news-jqepcr",
       "topic": "Vulnerability Management",
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -788,20 +904,6 @@
       "severity": "medium",
       "cves": [],
       "priorityScore": 38
-    },
-    {
-      "id": "news-5ozjly",
-      "topic": "Zero-Day & Critical Flaws",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T13:02:50.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 48
     },
     {
       "id": "news-1rj4kmo",
@@ -830,34 +932,6 @@
       "severity": "low",
       "cves": [],
       "priorityScore": 20
-    },
-    {
-      "id": "news-1h9i9q7",
-      "topic": "Vulnerability Management",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T10:50:25.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 58
-    },
-    {
-      "id": "news-17nz9p8",
-      "topic": "Threat Intelligence",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T09:24:19.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
     },
     {
       "id": "news-129yo5o",
@@ -928,34 +1002,6 @@
       "severity": "high",
       "cves": [],
       "priorityScore": 58
-    },
-    {
-      "id": "news-oh7213",
-      "topic": "AI News",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "source": "WIRED AI",
-      "publishedAt": "2026-12-23T10:30:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
-    },
-    {
-      "id": "news-16g4rrp",
-      "topic": "AI News",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "source": "WIRED AI",
-      "publishedAt": "2026-12-23T07:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
     },
     {
       "id": "news-10ulzg8",
@@ -1069,7 +1115,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 22
+      "priorityScore": 20
     },
     {
       "id": "news-1xkd6o7",
@@ -1083,7 +1129,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 23
+      "priorityScore": 21
     },
     {
       "id": "news-14m88wt",
@@ -1097,7 +1143,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 41
+      "priorityScore": 39
     },
     {
       "id": "news-8qfavv",
@@ -1111,7 +1157,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 39
+      "priorityScore": 37
     },
     {
       "id": "news-sos962",
@@ -1125,7 +1171,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 23
     },
     {
       "id": "news-u4n1b5",
@@ -1139,7 +1185,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 39
+      "priorityScore": 37
     },
     {
       "id": "news-jufax6",
@@ -1153,7 +1199,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 38
+      "priorityScore": 36
     },
     {
       "id": "news-1rs2sky",
@@ -1167,7 +1213,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 61
+      "priorityScore": 59
     },
     {
       "id": "news-1pr8ylm",
@@ -1181,7 +1227,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 22
+      "priorityScore": 20
     },
     {
       "id": "news-7yabqu",
@@ -1492,20 +1538,6 @@
       "priorityScore": 20
     },
     {
-      "id": "news-dtbuax",
-      "topic": "Security Analysis",
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-      "source": "Dark Reading",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
-    },
-    {
       "id": "news-1lhllpe",
       "topic": "Compliance & Regulation",
       "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
@@ -1616,34 +1648,6 @@
       "severity": "medium",
       "cves": [],
       "priorityScore": 37
-    },
-    {
-      "id": "news-16tua4g",
-      "topic": "Security Analysis",
-      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-      "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-      "source": "Dark Reading",
-      "publishedAt": "2026-12-17T22:55:02.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
-    },
-    {
-      "id": "news-1whea8u",
-      "topic": "Data Breach & Privacy",
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-      "source": "Dark Reading",
-      "publishedAt": "2026-12-17T22:35:32.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [],
-      "priorityScore": 56
     },
     {
       "id": "news-ib6oae",
