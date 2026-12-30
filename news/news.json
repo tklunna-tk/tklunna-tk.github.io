@@ -1,6 +1,302 @@
 {
-  "generatedAt": "2026-12-29T19:32:09.504Z",
+  "generatedAt": "2026-12-30T14:48:06.751Z",
   "items": [
+    {
+      "id": "news-1lnyt8r",
+      "topic": "Technology News",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-pu933e",
+      "topic": "Security Analysis",
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1b5jq33",
+      "topic": "Technology News",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-vh6zvy",
+      "topic": "Security News",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T13:58:29.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1hj36k8",
+      "topic": "Security News",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T13:10:18.000Z",
+      "category": "Information Technology",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1x20vzw",
+      "topic": "Cloud & Identity Security",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1xu3vm7",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T12:51:52.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1bpzu0s",
+      "topic": "Technology News",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "category": "Cybersecurity",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1d4klwl",
+      "topic": "Supply Chain & Malware",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T11:42:48.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [],
+      "priorityScore": 64
+    },
+    {
+      "id": "news-76ocju",
+      "topic": "Technology News",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1odrdxq",
+      "topic": "Data Breach & Privacy",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "source": "WIRED AI",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "category": "Data Privacy",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 42
+    },
+    {
+      "id": "news-mmb53n",
+      "topic": "Security News",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T09:16:32.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-1j7l2hw",
+      "topic": "Vulnerability Management",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T08:14:11.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [],
+      "priorityScore": 64
+    },
+    {
+      "id": "news-16s6gn9",
+      "topic": "Supply Chain & Malware",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T07:57:59.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-15eaq3d",
+      "topic": "Known Exploited Vulnerabilities",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T05:18:45.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
+      "severity": "critical",
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "priorityScore": 100
+    },
+    {
+      "id": "news-shhuvn",
+      "topic": "Threat Research",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own…",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T02:38:42.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-197cwlv",
+      "topic": "AI Security & Governance",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-30T02:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 44
+    },
+    {
+      "id": "news-tb9hpc",
+      "topic": "Technology News",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-crw645",
+      "topic": "Cybercrime Investigation",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow…",
+      "source": "KrebsOnSecurity",
+      "publishedAt": "2026-12-29T23:17:21.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 31
+    },
+    {
+      "id": "news-1h2bv7h",
+      "topic": "Technology News",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
+      "source": "The Verge",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-106mgpc",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T20:36:45.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 38
+    },
     {
       "id": "news-17e7d2y",
       "topic": "Zero-Day & Critical Flaws",
@@ -127,7 +423,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-tei6dl",
@@ -141,7 +437,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-dfab5w",
@@ -155,7 +451,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-11gpe7q",
@@ -169,63 +465,7 @@
       "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-1mogxow",
-      "topic": "Technology News",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-w983r9",
-      "topic": "Data Breach & Privacy",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:57:14.000Z",
-      "category": "Data Privacy",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-1w8gk9p",
-      "topic": "Technology News",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-1v1p3vs",
-      "topic": "Compliance & Regulation",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "category": "Regulatory and Compliance Updates",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
+      "priorityScore": 22
     },
     {
       "id": "news-1c98rxl",
@@ -241,7 +481,7 @@
       "cves": [
         "CVE-2026-157642"
       ],
-      "priorityScore": 70
+      "priorityScore": 67
     },
     {
       "id": "news-11l3qaa",
@@ -255,7 +495,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 84
+      "priorityScore": 81
     },
     {
       "id": "news-q446d7",
@@ -269,7 +509,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-uu4r3k",
@@ -283,7 +523,7 @@
       "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1qjp7en",
@@ -297,35 +537,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 84
-    },
-    {
-      "id": "news-t5f5s",
-      "topic": "Technology News",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-tcizrk",
-      "topic": "AI Security & Governance",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
+      "priorityScore": 81
     },
     {
       "id": "news-1txaafw",
@@ -339,7 +551,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 26
+      "priorityScore": 23
     },
     {
       "id": "news-1bvzpqj",
@@ -353,7 +565,7 @@
       "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-gkr5ro",
@@ -367,7 +579,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 42
+      "priorityScore": 39
     },
     {
       "id": "news-t7jkhv",
@@ -381,7 +593,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 84
+      "priorityScore": 81
     },
     {
       "id": "news-nwpsfp",
@@ -395,7 +607,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1u3iyy9",
@@ -411,7 +623,7 @@
       "cves": [
         "CVE-2026-81735"
       ],
-      "priorityScore": 90
+      "priorityScore": 87
     },
     {
       "id": "news-1sf8te0",
@@ -425,7 +637,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 94
+      "priorityScore": 91
     },
     {
       "id": "news-bx6kzt",
@@ -439,7 +651,7 @@
       "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-doylie",
@@ -453,7 +665,7 @@
       "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-t1r001",
@@ -467,7 +679,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-i4yhsk",
@@ -481,7 +693,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-qohe9d",
@@ -495,7 +707,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-12ab2u0",
@@ -509,7 +721,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1tsw4wz",
@@ -523,49 +735,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
-    },
-    {
-      "id": "news-w1p16a",
-      "topic": "Security News",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T21:37:41.000Z",
-      "category": "Information Technology",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 28
-    },
-    {
-      "id": "news-qb9yo6",
-      "topic": "Zero-Day & Critical Flaws",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T19:59:35.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
-      "severity": "critical",
-      "cves": [],
-      "priorityScore": 94
-    },
-    {
-      "id": "news-d5mrp7",
-      "topic": "Technology News",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-28T17:16:06.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
+      "priorityScore": 25
     },
     {
       "id": "news-1v6960l",
@@ -638,48 +808,6 @@
       "priorityScore": 41
     },
     {
-      "id": "news-w3y935",
-      "topic": "Security News",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:45:22.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-atj591",
-      "topic": "Data Breach & Privacy",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:23:54.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-1y7mx0l",
-      "topic": "Security News",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T14:39:18.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
       "id": "news-69ly6h",
       "topic": "Security Analysis",
       "title": "A Tour of Hacktivism in the United States",
@@ -702,20 +830,6 @@
       "publishedAt": "2026-12-28T14:00:00.000Z",
       "category": "Cybersecurity",
       "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-tp6jtk",
-      "topic": "Security News",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T13:28:56.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
@@ -764,64 +878,6 @@
       "priorityScore": 81
     },
     {
-      "id": "news-1awqvuv",
-      "topic": "Cloud & Identity Security",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T04:34:56.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-1of8o9i",
-      "topic": "Zero-Day & Critical Flaws",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T04:16:20.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
-      "severity": "critical",
-      "cves": [],
-      "priorityScore": 81
-    },
-    {
-      "id": "news-19twaje",
-      "topic": "Threat Research",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T03:49:24.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
-    },
-    {
-      "id": "news-wu2uia",
-      "topic": "Vulnerability Management",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T03:04:29.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-160591"
-      ],
-      "priorityScore": 67
-    },
-    {
       "id": "news-a5d8f",
       "topic": "AI News",
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -833,7 +889,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 23
+      "priorityScore": 20
     },
     {
       "id": "news-lccy10",
@@ -847,7 +903,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 39
+      "priorityScore": 36
     },
     {
       "id": "news-c07f2g",
@@ -914,20 +970,6 @@
       "publishedAt": "2026-12-24T11:00:00.000Z",
       "category": "Artificial Intelligence",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
-    },
-    {
-      "id": "news-1x4vz5a",
-      "topic": "AI News",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "source": "WIRED AI",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
@@ -1015,7 +1057,7 @@
       "impact": "Validate cloud posture, privileged IAM permissions, workload identity, and audit logging coverage.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 23
     },
     {
       "id": "news-j25rvp",
@@ -1031,7 +1073,7 @@
       "cves": [
         "CVE-2026-143945"
       ],
-      "priorityScore": 67
+      "priorityScore": 65
     },
     {
       "id": "news-1nsej2e",
@@ -1045,7 +1087,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 23
+      "priorityScore": 21
     },
     {
       "id": "news-1wpmiei",
@@ -1059,7 +1101,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 39
+      "priorityScore": 37
     },
     {
       "id": "news-19hg8q5",
@@ -1073,7 +1115,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 58
+      "priorityScore": 56
     },
     {
       "id": "news-1olealt",
@@ -1087,7 +1129,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 38
+      "priorityScore": 36
     },
     {
       "id": "news-oidphl",
@@ -1101,7 +1143,7 @@
       "impact": "Validate cloud posture, privileged IAM permissions, workload identity, and audit logging coverage.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 41
+      "priorityScore": 39
     },
     {
       "id": "news-14q9mfz",
@@ -1482,20 +1524,6 @@
       "priorityScore": 36
     },
     {
-      "id": "news-5454y7",
-      "topic": "Known Exploited Vulnerabilities",
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-      "source": "Dark Reading",
-      "publishedAt": "2026-12-18T18:38:26.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
-      "severity": "critical",
-      "cves": [],
-      "priorityScore": 76
-    },
-    {
       "id": "news-1fv9g33",
       "topic": "Microsoft Security",
       "title": "Accelerating the transition to stronger cryptography",
@@ -1522,20 +1550,6 @@
       "severity": "medium",
       "cves": [],
       "priorityScore": 39
-    },
-    {
-      "id": "news-8dwneg",
-      "topic": "Security Analysis",
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "summary": "If your team can't report time to ownership, you need to build that metric.",
-      "source": "Dark Reading",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "category": "Cybersecurity",
-      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 20
     },
     {
       "id": "news-1lhllpe",
@@ -1672,20 +1686,6 @@
       "publishedAt": "2026-12-17T20:05:31.000Z",
       "category": "Cloud Security",
       "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
-      "impact": "Validate cloud posture, privileged IAM permissions, workload identity, and audit logging coverage.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 39
-    },
-    {
-      "id": "news-1i7p3pu",
-      "topic": "Cloud & Identity Security",
-      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
-      "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without…",
-      "source": "AWS Security Blog",
-      "publishedAt": "2026-12-17T19:29:22.000Z",
-      "category": "Cloud Security",
-      "link": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
       "impact": "Validate cloud posture, privileged IAM permissions, workload identity, and audit logging coverage.",
       "severity": "medium",
       "cves": [],
