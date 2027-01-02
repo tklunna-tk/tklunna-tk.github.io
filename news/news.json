@@ -1,6 +1,162 @@
 {
-  "generatedAt": "2027-01-01T13:00:18.738Z",
+  "generatedAt": "2027-01-02T13:00:19.232Z",
   "items": [
+    {
+      "id": "news-1mqt6fm",
+      "topic": "Cloud & Identity Security",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone…",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T12:30:52.000Z",
+      "category": "Threat Intelligence",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-r7mley",
+      "topic": "Threat Intelligence",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A…",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T12:25:16.000Z",
+      "category": "Cybersecurity",
+      "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "impact": "Review security architecture, control effectiveness, and team operational readiness.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-15n62gb",
+      "topic": "Zero-Day & Critical Flaws",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution…",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T12:00:38.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [],
+      "priorityScore": 74
+    },
+    {
+      "id": "news-esnajn",
+      "topic": "Vulnerability Management",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a…",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T01:52:58.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [
+        "CVE-2026-132519"
+      ],
+      "priorityScore": 70
+    },
+    {
+      "id": "news-1v330kc",
+      "topic": "Data Breach & Privacy",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "category": "Data Privacy",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
+      "severity": "high",
+      "cves": [],
+      "priorityScore": 61
+    },
+    {
+      "id": "news-e43zc",
+      "topic": "Technology News",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-1820fsd",
+      "topic": "AI Security & Governance",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "medium",
+      "cves": [],
+      "priorityScore": 41
+    },
+    {
+      "id": "news-v5a4by",
+      "topic": "Technology News",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 25
+    },
+    {
+      "id": "news-18o5r53",
+      "topic": "Security News",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+      "source": "BleepingComputer",
+      "publishedAt": "2027-01-01T13:31:39.000Z",
+      "category": "Vulnerabilities and Exploits",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 28
+    },
+    {
+      "id": "news-16bqyn5",
+      "topic": "Technology News",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "category": "Artificial Intelligence",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 22
+    },
+    {
+      "id": "news-1y82uc",
+      "topic": "Technology News",
+      "title": "What to expect at CES 2027",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to…",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "category": "Information Technology",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
+      "severity": "low",
+      "cves": [],
+      "priorityScore": 22
+    },
     {
       "id": "news-s4ek84",
       "topic": "Vulnerability Management",
@@ -13,7 +169,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-l3in26",
@@ -27,7 +183,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-15ohnf8",
@@ -41,13 +197,13 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-qdu3qm",
       "topic": "Vulnerability Management",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization…",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization…",
       "source": "The Hacker News",
       "publishedAt": "2027-01-01T07:02:29.000Z",
       "category": "Cloud Security",
@@ -55,7 +211,7 @@
       "impact": "Validate cloud posture, privileged IAM permissions, workload identity, and audit logging coverage.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-1qmfinn",
@@ -69,7 +225,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-36u2y9",
@@ -85,7 +241,7 @@
       "cves": [
         "CVE-2026-160777"
       ],
-      "priorityScore": 90
+      "priorityScore": 87
     },
     {
       "id": "news-2rm65y",
@@ -99,7 +255,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-vb35y2",
@@ -113,7 +269,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-2rnazv",
@@ -127,7 +283,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 47
+      "priorityScore": 44
     },
     {
       "id": "news-nsr8jw",
@@ -141,7 +297,7 @@
       "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-1808l42",
@@ -155,7 +311,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 44
+      "priorityScore": 41
     },
     {
       "id": "news-1e6ndpu",
@@ -169,7 +325,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-azdby3",
@@ -183,7 +339,7 @@
       "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
       "severity": "critical",
       "cves": [],
-      "priorityScore": 94
+      "priorityScore": 91
     },
     {
       "id": "news-16cad7l",
@@ -197,7 +353,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 64
+      "priorityScore": 61
     },
     {
       "id": "news-5ev8d8",
@@ -211,7 +367,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-h8k4e",
@@ -225,7 +381,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-1n9l15a",
@@ -412,20 +568,6 @@
       "priorityScore": 41
     },
     {
-      "id": "news-2vxaui",
-      "topic": "Technology News",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T22:59:07.000Z",
-      "category": "Information Technology",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "impact": "Monitor for operational, infrastructure planning, endpoint lifecycle, or vendor strategy implications.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
       "id": "news-k4om04",
       "topic": "Security News",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -454,20 +596,6 @@
       "priorityScore": 28
     },
     {
-      "id": "news-1cgpvj2",
-      "topic": "Technology News",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T18:25:25.000Z",
-      "category": "Regulatory and Compliance Updates",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
       "id": "news-1bv9dmy",
       "topic": "Threat Intelligence",
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -494,20 +622,6 @@
       "severity": "medium",
       "cves": [],
       "priorityScore": 41
-    },
-    {
-      "id": "news-1ngur08",
-      "topic": "Technology News",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T15:23:46.000Z",
-      "category": "Regulatory and Compliance Updates",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "impact": "Review governance obligations, policy alignment, control evidence, and reporting timelines.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
     },
     {
       "id": "news-1d8n9ba",
@@ -542,20 +656,6 @@
       "priorityScore": 87
     },
     {
-      "id": "news-1lnyt8r",
-      "topic": "Technology News",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
       "id": "news-pu933e",
       "topic": "Security Analysis",
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -570,24 +670,10 @@
       "priorityScore": 25
     },
     {
-      "id": "news-1b5jq33",
-      "topic": "Technology News",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
       "id": "news-vh6zvy",
       "topic": "Security News",
       "title": "Apache Software Foundation discloses breach, resets credentials",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December.",
       "source": "BleepingComputer",
       "publishedAt": "2026-12-30T13:58:29.000Z",
       "category": "Threat Intelligence",
@@ -612,20 +698,6 @@
       "priorityScore": 25
     },
     {
-      "id": "news-1x20vzw",
-      "topic": "Cloud & Identity Security",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 22
-    },
-    {
       "id": "news-1xu3vm7",
       "topic": "Zero-Day & Critical Flaws",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -637,7 +709,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-1l01b0j",
@@ -651,7 +723,7 @@
       "impact": "Federal cybersecurity advisory: verify applicability across enterprise assets and track required mitigations.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 67
+      "priorityScore": 64
     },
     {
       "id": "news-1d4klwl",
@@ -665,7 +737,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 61
+      "priorityScore": 58
     },
     {
       "id": "news-1odrdxq",
@@ -679,7 +751,7 @@
       "impact": "Evaluate data protection obligations, customer notification workflows, and third-party data handling.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 39
+      "priorityScore": 36
     },
     {
       "id": "news-mmb53n",
@@ -693,7 +765,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-1j7l2hw",
@@ -707,7 +779,7 @@
       "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
       "severity": "high",
       "cves": [],
-      "priorityScore": 61
+      "priorityScore": 58
     },
     {
       "id": "news-16s6gn9",
@@ -721,7 +793,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 41
+      "priorityScore": 38
     },
     {
       "id": "news-15eaq3d",
@@ -737,7 +809,7 @@
       "cves": [
         "CVE-2020-15175"
       ],
-      "priorityScore": 97
+      "priorityScore": 94
     },
     {
       "id": "news-shhuvn",
@@ -751,7 +823,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-197cwlv",
@@ -765,7 +837,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 41
+      "priorityScore": 38
     },
     {
       "id": "news-crw645",
@@ -779,7 +851,7 @@
       "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 28
+      "priorityScore": 25
     },
     {
       "id": "news-106mgpc",
@@ -793,65 +865,7 @@
       "impact": "Assess affected software inventory, prioritize patching, and validate compensating controls.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 35
-    },
-    {
-      "id": "news-17e7d2y",
-      "topic": "Zero-Day & Critical Flaws",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T19:17:32.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "impact": "Immediate exposure review and remediation planning required, prioritizing internet-facing and business-critical assets.",
-      "severity": "critical",
-      "cves": [
-        "CVE-2026-81735"
-      ],
-      "priorityScore": 87
-    },
-    {
-      "id": "news-xdk9pr",
-      "topic": "Vulnerability Management",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T16:11:48.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-18vijdg",
-      "topic": "AI Security & Governance",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T16:11:45.000Z",
-      "category": "Artificial Intelligence",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
-      "severity": "medium",
-      "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-1lugfu3",
-      "topic": "Threat Research",
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T16:07:53.000Z",
-      "category": "Threat Intelligence",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "impact": "Review detection rules, threat hunting telemetry, identity protections, and incident playbooks.",
-      "severity": "low",
-      "cves": [],
-      "priorityScore": 25
+      "priorityScore": 32
     },
     {
       "id": "news-tei6dl",
@@ -865,7 +879,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 25
+      "priorityScore": 22
     },
     {
       "id": "news-dfab5w",
@@ -879,23 +893,7 @@
       "impact": "Review security architecture, control effectiveness, and team operational readiness.",
       "severity": "medium",
       "cves": [],
-      "priorityScore": 41
-    },
-    {
-      "id": "news-1c98rxl",
-      "topic": "Vulnerability Management",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as…",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T12:46:39.000Z",
-      "category": "Vulnerabilities and Exploits",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "impact": "Elevated risk to operations, identity controls, customer trust, incident response readiness, or third-party assurance.",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-157642"
-      ],
-      "priorityScore": 64
+      "priorityScore": 38
     },
     {
       "id": "news-1txaafw",
@@ -1021,7 +1019,7 @@
       "impact": "Assess AI governance, sensitive data handling, acceptable use policies, and vendor dependencies.",
       "severity": "low",
       "cves": [],
-      "priorityScore": 20
+      "priorityScore": 18
     },
     {
       "id": "news-q5vwy1",
